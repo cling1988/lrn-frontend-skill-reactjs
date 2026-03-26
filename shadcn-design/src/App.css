@@ -1,0 +1,49 @@
+@keyframes hero-entrance {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes art-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.hero-surface {
+  animation: hero-entrance 600ms ease-out both;
+}
+
+.featured-glow {
+  background:
+    radial-gradient(circle at top, color-mix(in srgb, var(--color-primary) 24%, transparent), transparent 58%),
+    radial-gradient(circle at bottom, color-mix(in srgb, var(--color-accent) 18%, transparent), transparent 52%);
+}
+
+.featured-art {
+  animation: art-float 6s ease-in-out infinite;
+}
+
+.pokemon-card {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--color-primary) 22%, var(--color-border));
+  box-shadow: 0 20px 48px -32px rgba(15, 23, 42, 0.35);
+}

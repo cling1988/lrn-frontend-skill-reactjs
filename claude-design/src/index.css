@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee:wght@400&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-display: 'Bungee', cursive;
+  --font-body: 'IBM Plex Sans', sans-serif;
+  --surface-bg: #f7f0e6;
+  --surface-dark: #2d232d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--surface-dark);
+  background:
+    radial-gradient(circle at 12% 12%, rgba(255, 255, 255, 0.86), transparent 28%),
+    radial-gradient(circle at 88% 8%, rgba(227, 53, 13, 0.2), transparent 24%),
+    linear-gradient(160deg, var(--surface-bg) 0%, #efe2d4 55%, #ead7ca 100%);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.25;
+  background-image: radial-gradient(#8f7e6d 0.5px, transparent 0.5px);
+  background-size: 12px 12px;
+}

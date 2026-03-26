@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;700&family=Sora:wght@400;600&display=swap');
+
+:root {
+  --accent: #ef4f4f;
+  --line: #d8e4f3;
+  --ink-strong: #10233f;
+  --ink-muted: #4a6386;
+  --body: 'Sora', 'Segoe UI', sans-serif;
+  --display: 'Chakra Petch', 'Segoe UI', sans-serif;
+
+  font: 16px/1.5 var(--body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink-strong);
+  background:
+    radial-gradient(circle at 12% 8%, #ffe5b4 0%, rgba(255, 229, 180, 0) 42%),
+    radial-gradient(circle at 95% 85%, #d6ecff 0%, rgba(214, 236, 255, 0) 40%),
+    linear-gradient(165deg, #fdf9f2, #eef6ff 45%, #fdf9f2);
+  min-height: 100svh;
+}
+
+#root {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  min-height: 100svh;
+}
